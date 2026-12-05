@@ -62,7 +62,7 @@ export function AboutModal({ isOpen, onClose }: AboutModalProps) {
                   {/* Upper-Body Crop Window (x: 27%..86%, y: 28%..72.25% of 1200x1600 photo) */}
                   <div className="relative aspect-square w-full overflow-hidden rounded-[2px] border border-[#E6DDD0] bg-[#EFE9DF]">
                     <img
-                      src="/assets/aistudio/WhatsApp_Image_2026-11-17_at_22.33.55_3368cf2b.jpeg"
+                      src="./assets/aistudio/WhatsApp_Image_2026-11-17_at_22.33.55_3368cf2b.jpeg"
                       alt="Portrait of Phalak smiling outdoors in a striped shirt"
                       className="pointer-events-none absolute -top-[63.3%] -left-[45.76%] h-[226%] w-[169.5%] max-w-none select-none contrast-[1.01] saturate-[0.96]"
                     />
