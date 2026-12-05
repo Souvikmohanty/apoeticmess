@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", "Noto Serif Devanagari", Georgia, serif;
+  --font-serif-body: "Lora", "Noto Serif Devanagari", Georgia, serif;
+  --font-sans-ui: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-signature: "Bodoni Moda", "Cormorant Garamond", Georgia, serif;
+  --font-epigraph: "EB Garamond", Georgia, serif;
+
+  --color-desk: #F4EFE6;
+  --color-paper: #FBF9F5;
+  --color-paper-edge: #EFE9DF;
+  --color-linen: #E8E0D4;
+  --color-ink: #1C1917;
+  --color-ink-muted: #6C655D;
+  --color-ink-faint: #9B938A;
+  --color-rule: #DDD5C7;
+  --color-accent: #8C4A27;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans-ui);
+    background-color: var(--color-desk);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-prose {
+    font-family: var(--font-serif-body);
+  }
+
+  .font-devanagari {
+    font-family: "Noto Serif Devanagari", "Lora", serif;
+    line-height: 1.88;
+  }
+}
+
+.font-signature {
+  font-family: var(--font-signature);
+  font-style: normal;
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.font-epigraph {
+  font-family: var(--font-epigraph);
+  font-style: italic;
+  text-wrap: balance;
+}
+
+/* Subtle archival study wall dot grid & paper texture */
+.study-wall-bg {
+  background-color: #F4EFE6;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 15% 8%, rgba(253, 246, 232, 0.72), transparent 65%),
+    radial-gradient(rgba(28, 25, 23, 0.085) 0.9px, transparent 0.9px);
+  background-size: 100% 100%, 24px 24px;
+}
+
+.paper-sheet {
+  background-color: #FBF9F5;
+  background-image: radial-gradient(rgba(28, 25, 23, 0.018) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.spread-gutter-left {
+  background-image: linear-gradient(
+    to left,
+    rgba(28, 25, 23, 0.06) 0%,
+    rgba(28, 25, 23, 0.018) 18px,
+    transparent 44px
+  );
+}
+
+.spread-gutter-right {
+  background-image: linear-gradient(
+    to right,
+    rgba(28, 25, 23, 0.055) 0%,
+    rgba(28, 25, 23, 0.015) 16px,
+    transparent 42px
+  );
+}
+
+.book-cover-shadow {
+  box-shadow:
+    0 1px 2px rgba(28, 25, 23, 0.06),
+    0 10px 24px -10px rgba(28, 25, 23, 0.14),
+    inset 6px 0 12px -8px rgba(28, 25, 23, 0.16);
+}
+
+.open-book-shadow {
+  box-shadow:
+    0 1px 3px rgba(28, 25, 23, 0.05),
+    0 18px 42px -18px rgba(28, 25, 23, 0.16),
+    0 6px 14px -8px rgba(28, 25, 23, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

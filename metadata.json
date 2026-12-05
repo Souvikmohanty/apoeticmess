@@ -1,0 +1,6 @@
+{
+  "name": "Collected Writings",
+  "description": "A minimalist literary bookshelf and interactive open-book reader for Collected Writings by apoeticmess / Phalak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
